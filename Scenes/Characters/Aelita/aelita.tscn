@@ -1,0 +1,281 @@
+[gd_scene load_steps=62 format=3 uid="uid://dr5ucrliuffp"]
+
+[ext_resource type="PackedScene" uid="uid://cmtq11jn4ek7g" path="res://Scenes/BaseFighter/BaseFighter.tscn" id="1_g2tng"]
+[ext_resource type="Script" uid="uid://dt1olj28y8tlp" path="res://Scenes/Characters/Aelita/aelita.gd" id="2_2yb4m"]
+[ext_resource type="Texture2D" uid="uid://cavsc03ctjbh7" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-0.png" id="2_317no"]
+[ext_resource type="Texture2D" uid="uid://yiysayvaq8nf" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-113.png" id="3_2ggnj"]
+[ext_resource type="Texture2D" uid="uid://x6r34fhav8xn" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-1.png" id="3_2yb4m"]
+[ext_resource type="Texture2D" uid="uid://bnxkyq5b4ubw7" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-114.png" id="4_1bim1"]
+[ext_resource type="Texture2D" uid="uid://cwyo1qpn0mawr" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-2.png" id="4_6tm3n"]
+[ext_resource type="Texture2D" uid="uid://texl5isyuoc" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-3.png" id="5_62om2"]
+[ext_resource type="Texture2D" uid="uid://c8byw7g8rywvg" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-115.png" id="5_u3eot"]
+[ext_resource type="Texture2D" uid="uid://bpxlkp254r4u4" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-116.png" id="6_3sdyq"]
+[ext_resource type="Texture2D" uid="uid://gh6bsi7hkvqo" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-4.png" id="6_apjdn"]
+[ext_resource type="Texture2D" uid="uid://brsymyxbrkvfj" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-117.png" id="7_rfrgx"]
+[ext_resource type="Texture2D" uid="uid://b4lvq5184xyl" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-5.png" id="7_trdus"]
+[ext_resource type="Texture2D" uid="uid://b7107c05jc37f" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-6.png" id="8_vmsiv"]
+[ext_resource type="Texture2D" uid="uid://ds2so0bfgq7ef" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-118.png" id="8_vnm1x"]
+[ext_resource type="Texture2D" uid="uid://corjobebj8x44" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-119.png" id="9_hewix"]
+[ext_resource type="Texture2D" uid="uid://ikbbpjkyqqa0" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-7.png" id="9_lmxtu"]
+[ext_resource type="Texture2D" uid="uid://da861a5lyykyo" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-120.png" id="10_bxmxx"]
+[ext_resource type="Texture2D" uid="uid://c6wea48dop8my" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-8.png" id="10_s7fsw"]
+[ext_resource type="Texture2D" uid="uid://bnnhlcdo7q74h" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-9.png" id="11_w7byy"]
+[ext_resource type="Texture2D" uid="uid://ckavvtlx6v87l" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-121.png" id="11_x8yxg"]
+[ext_resource type="Texture2D" uid="uid://juv0uxgpmhch" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-122.png" id="12_0i4lc"]
+[ext_resource type="Texture2D" uid="uid://d0hhes6gxwa8l" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-10.png" id="12_afcio"]
+[ext_resource type="Texture2D" uid="uid://qav463r8ycxt" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-123.png" id="13_po003"]
+[ext_resource type="Texture2D" uid="uid://bb0l7fii62ogt" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-11.png" id="13_pyflb"]
+[ext_resource type="Texture2D" uid="uid://dmw6lj2dtc116" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-12.png" id="14_6mrfp"]
+[ext_resource type="Texture2D" uid="uid://c0xswtf8pqlkm" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-124.png" id="14_bjkdb"]
+[ext_resource type="Texture2D" uid="uid://bcho8hdsap23t" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-13.png" id="15_0q75i"]
+[ext_resource type="Texture2D" uid="uid://bbm704mg2275l" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-125.png" id="15_7ur55"]
+[ext_resource type="Texture2D" uid="uid://sp3qwtf7873a" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-126.png" id="16_3bcsn"]
+[ext_resource type="Texture2D" uid="uid://cttwlgp4aeje3" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-14.png" id="16_psuvl"]
+[ext_resource type="Texture2D" uid="uid://clsuptegeq4ek" path="res://assets/character sprites/akiha/akiha_idle/akiha_0-15.png" id="17_jk2cx"]
+[ext_resource type="Texture2D" uid="uid://bhbnqcwc2wqbm" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-127.png" id="17_owa83"]
+[ext_resource type="Texture2D" uid="uid://bptlfks3iinur" path="res://assets/character sprites/akiha/akiha_crouch/akiha_0-128.png" id="18_tqq7t"]
+[ext_resource type="Texture2D" uid="uid://c64qpx1e4vllr" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-275.png" id="19_lmxtu"]
+[ext_resource type="Texture2D" uid="uid://dj4dnrvjqvfnm" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-276.png" id="20_s7fsw"]
+[ext_resource type="Texture2D" uid="uid://bex2peo87pyvg" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-277.png" id="21_w7byy"]
+[ext_resource type="Texture2D" uid="uid://caroobsoai626" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-278.png" id="22_afcio"]
+[ext_resource type="Texture2D" uid="uid://deu8uvoi13a6w" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-279.png" id="23_pyflb"]
+[ext_resource type="Texture2D" uid="uid://ofewugg6c1x8" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-280.png" id="24_6mrfp"]
+[ext_resource type="Texture2D" uid="uid://bnc1217u2bd0e" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-281.png" id="25_0q75i"]
+[ext_resource type="Texture2D" uid="uid://dmy0c4rnemqr4" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-282.png" id="26_psuvl"]
+[ext_resource type="Texture2D" uid="uid://cilnv1maabwg3" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-283.png" id="27_jk2cx"]
+[ext_resource type="Texture2D" uid="uid://duv0avbqqxmmh" path="res://assets/character sprites/akiha/akiha_walk/akiha_0-284.png" id="28_uhpth"]
+[ext_resource type="Texture2D" uid="uid://dvtwcntppjcp6" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-129.png" id="35_rfrgx"]
+[ext_resource type="Texture2D" uid="uid://bfyrttfs8ahtp" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-130.png" id="36_vnm1x"]
+[ext_resource type="Texture2D" uid="uid://ctbenvdwrdjd6" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-131.png" id="37_hewix"]
+[ext_resource type="Texture2D" uid="uid://dql7qktwhs8rv" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-132.png" id="38_bxmxx"]
+[ext_resource type="Texture2D" uid="uid://bbcg3ni1bavgf" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-133.png" id="39_x8yxg"]
+[ext_resource type="Texture2D" uid="uid://bcuupq7vdjysc" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-134.png" id="40_0i4lc"]
+[ext_resource type="Texture2D" uid="uid://bgv6ktw70d31r" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-135.png" id="41_po003"]
+[ext_resource type="Texture2D" uid="uid://cpnfqbc5gseml" path="res://assets/character sprites/akiha/akiha_jump/akiha_0-136.png" id="42_bjkdb"]
+[ext_resource type="Texture2D" uid="uid://dgv2bcbd8s7wl" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-20.png" id="43_1hrsq"]
+[ext_resource type="Texture2D" uid="uid://bkbun424uj7q6" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-21.png" id="44_vesbp"]
+[ext_resource type="Texture2D" uid="uid://bx5cbpi7fquns" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-22.png" id="45_al8d6"]
+[ext_resource type="Texture2D" uid="uid://dlibm2y04y8tu" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-23.png" id="46_tre7k"]
+[ext_resource type="Texture2D" uid="uid://db0qvmpxsel06" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-24.png" id="47_3kt8i"]
+[ext_resource type="Texture2D" uid="uid://13fxvdh0twnx" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-25.png" id="48_xosex"]
+[ext_resource type="Texture2D" uid="uid://c7b5ce0lvid48" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-26.png" id="49_x88on"]
+[ext_resource type="Texture2D" uid="uid://qdxl0ykjfgl5" path="res://assets/character sprites/akiha/akiha_attacks/akiha_light_1/akiha_0-27.png" id="50_kulvq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_spl3n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_2ggnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1bim1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_u3eot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3sdyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rfrgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vnm1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_hewix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_bxmxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_x8yxg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0i4lc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_po003")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bjkdb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7ur55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_3bcsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_owa83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_tqq7t")
+}],
+"loop": true,
+"name": &"akiha_crouch",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_317no")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2yb4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6tm3n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_62om2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_apjdn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_trdus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vmsiv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lmxtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_s7fsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_w7byy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_afcio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pyflb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6mrfp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0q75i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_psuvl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jk2cx")
+}],
+"loop": true,
+"name": &"akiha_idle",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_rfrgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_vnm1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_hewix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_bxmxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_x8yxg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_0i4lc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_po003")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_bjkdb")
+}],
+"loop": false,
+"name": &"akiha_jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_1hrsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_vesbp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_al8d6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_tre7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_3kt8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_xosex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_x88on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_kulvq")
+}],
+"loop": false,
+"name": &"akiha_light_1",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_lmxtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_s7fsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_w7byy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_afcio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_pyflb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6mrfp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_0q75i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_psuvl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_jk2cx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_uhpth")
+}],
+"loop": true,
+"name": &"akiha_walk",
+"speed": 12.0
+}]
+
+[node name="Aelita" instance=ExtResource("1_g2tng")]
+script = ExtResource("2_2yb4m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="0"]
+texture_filter = 1
+position = Vector2(6, -283)
+sprite_frames = SubResource("SpriteFrames_spl3n")
+animation = &"akiha_idle"
+autoplay = "akiha_idle"
+
+[node name="Sprite2D" parent="." index="2"]
+visible = false
+texture = ExtResource("2_317no")
+
+[node name="Hitbox" parent="." index="3"]
+visible = true

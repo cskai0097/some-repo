@@ -1,0 +1,286 @@
+[gd_scene load_steps=65 format=3 uid="uid://bgmxiwjjwper8"]
+
+[ext_resource type="PackedScene" uid="uid://bu3bvywbtyqih" path="res://Scenes/BaseFighter2/BaseFighter2.tscn" id="1_ptk46"]
+[ext_resource type="Texture2D" uid="uid://ck3kub6rk27vc" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-0.png" id="2_tm1u8"]
+[ext_resource type="Script" uid="uid://dbw82oou7j1ne" path="res://Scenes/Characters/Yumi/yumi.gd" id="2_wfgfv"]
+[ext_resource type="Texture2D" uid="uid://s3qqovi6bmku" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-1.png" id="3_wfgfv"]
+[ext_resource type="Texture2D" uid="uid://df7pfja6orukn" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-171.png" id="3_xdo46"]
+[ext_resource type="Texture2D" uid="uid://b74es6yiie7jp" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-2.png" id="4_lu0ha"]
+[ext_resource type="Texture2D" uid="uid://cwgcgjke8tepe" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-172.png" id="4_untgg"]
+[ext_resource type="Texture2D" uid="uid://6ip4pt6hnb1d" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-173.png" id="5_eekjb"]
+[ext_resource type="Texture2D" uid="uid://br6dn6g23daow" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-3.png" id="5_iib2p"]
+[ext_resource type="Texture2D" uid="uid://ddhpuccglan3f" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-174.png" id="6_pf4xs"]
+[ext_resource type="Texture2D" uid="uid://rb2aqx4xa8b7" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-4.png" id="6_u6j4b"]
+[ext_resource type="Texture2D" uid="uid://blk4wu2235mvt" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-175.png" id="7_r1cbe"]
+[ext_resource type="Texture2D" uid="uid://bpqufa5w565ml" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-5.png" id="7_r6yrg"]
+[ext_resource type="Texture2D" uid="uid://dgrte54k7468w" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-6.png" id="8_8tdpg"]
+[ext_resource type="Texture2D" uid="uid://bb8ayrr0nr7vw" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-176.png" id="8_u8hpd"]
+[ext_resource type="Texture2D" uid="uid://m522afbx2wep" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-177.png" id="9_1w4s2"]
+[ext_resource type="Texture2D" uid="uid://c3is3whdd71qd" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-7.png" id="9_3240h"]
+[ext_resource type="Texture2D" uid="uid://bskhi4mhke37q" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-178.png" id="10_03to4"]
+[ext_resource type="Texture2D" uid="uid://ck03cio7a718b" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-8.png" id="10_v8u8s"]
+[ext_resource type="Texture2D" uid="uid://7juch3vnnrw0" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-179.png" id="11_hmc1g"]
+[ext_resource type="Texture2D" uid="uid://xs61f2fxwuyl" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-9.png" id="11_pjikt"]
+[ext_resource type="Texture2D" uid="uid://sdealbfpmyi3" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-10.png" id="12_50qdc"]
+[ext_resource type="Texture2D" uid="uid://cym8uoqsamwet" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-180.png" id="12_wgpcr"]
+[ext_resource type="Texture2D" uid="uid://suo2blwwu8do" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-11.png" id="13_cfyyn"]
+[ext_resource type="Texture2D" uid="uid://bsbq3s7ocukg6" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-181.png" id="13_om35m"]
+[ext_resource type="Texture2D" uid="uid://dkt6wyeqwrggw" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-182.png" id="14_0omfb"]
+[ext_resource type="Texture2D" uid="uid://dojhb2u0py38n" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-12.png" id="14_excve"]
+[ext_resource type="Texture2D" uid="uid://bdmf255cx5pnw" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-183.png" id="15_0hijq"]
+[ext_resource type="Texture2D" uid="uid://b5er0etsgp47k" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-13.png" id="15_2wyku"]
+[ext_resource type="Texture2D" uid="uid://ce6rqci5hnuri" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-184.png" id="16_hmh4c"]
+[ext_resource type="Texture2D" uid="uid://cpg8mjdpmhhen" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-14.png" id="16_p4b06"]
+[ext_resource type="Texture2D" uid="uid://4acqnrc3pr4q" path="res://assets/character sprites/aoko/aoko_crouch/aoko_0-185.png" id="17_l4l1g"]
+[ext_resource type="Texture2D" uid="uid://c1h70138ikcox" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-15.png" id="17_px47t"]
+[ext_resource type="Texture2D" uid="uid://b75dsmwts22d5" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-16.png" id="18_a553y"]
+[ext_resource type="Texture2D" uid="uid://djq2lrnrigq81" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-17.png" id="19_owxbe"]
+[ext_resource type="Texture2D" uid="uid://crduc2l0frvm6" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-18.png" id="20_i777x"]
+[ext_resource type="Texture2D" uid="uid://blj0lnccx6uai" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-19.png" id="21_drais"]
+[ext_resource type="Texture2D" uid="uid://c7738fspc0gnn" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-20.png" id="22_j8ncl"]
+[ext_resource type="Texture2D" uid="uid://b5lk00chkoi1y" path="res://assets/character sprites/aoko/aoko_idle/aoko_0-21.png" id="23_gpuvu"]
+[ext_resource type="Texture2D" uid="uid://dia1vyq4v4xgj" path="res://assets/character sprites/aoko/aoko_attacks/aoko_light_1/aoko_0-22.png" id="25_3240h"]
+[ext_resource type="Texture2D" uid="uid://fc3fi6jhyhxg" path="res://assets/character sprites/aoko/aoko_attacks/aoko_light_1/aoko_0-23.png" id="26_v8u8s"]
+[ext_resource type="Texture2D" uid="uid://cxocq6drmlwts" path="res://assets/character sprites/aoko/aoko_attacks/aoko_light_1/aoko_0-24.png" id="27_pjikt"]
+[ext_resource type="Texture2D" uid="uid://dekym784evxgm" path="res://assets/character sprites/aoko/aoko_attacks/aoko_light_1/aoko_0-25.png" id="28_50qdc"]
+[ext_resource type="Texture2D" uid="uid://dc6dv7s5slvhn" path="res://assets/character sprites/aoko/aoko_attacks/aoko_light_1/aoko_0-26.png" id="29_cfyyn"]
+[ext_resource type="Texture2D" uid="uid://chbs6hnbhd2hp" path="res://assets/character sprites/aoko/aoko_attacks/aoko_light_1/aoko_0-27.png" id="30_excve"]
+[ext_resource type="Texture2D" uid="uid://b83ijxbmcp3f0" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-442.png" id="31_owxbe"]
+[ext_resource type="Texture2D" uid="uid://dtpkrslyt5uki" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-443.png" id="32_i777x"]
+[ext_resource type="Texture2D" uid="uid://41d4d88k0p7y" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-444.png" id="33_drais"]
+[ext_resource type="Texture2D" uid="uid://77o1ps15ijm7" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-445.png" id="34_j8ncl"]
+[ext_resource type="Texture2D" uid="uid://3n1gmvk2vp6i" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-446.png" id="35_gpuvu"]
+[ext_resource type="Texture2D" uid="uid://ctok8dg0o5qvf" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-447.png" id="36_pdi0c"]
+[ext_resource type="Texture2D" uid="uid://chmj2ypl2ig8g" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-448.png" id="37_kfopl"]
+[ext_resource type="Texture2D" uid="uid://ckj52lj1cbaib" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-449.png" id="38_k7bsn"]
+[ext_resource type="Texture2D" uid="uid://cu8f25xyosgxy" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-450.png" id="39_vxdx5"]
+[ext_resource type="Texture2D" uid="uid://ri7kpb5np46b" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-186.png" id="40_hmc1g"]
+[ext_resource type="Texture2D" uid="uid://c41gaodc3newe" path="res://assets/character sprites/aoko/aoko_walk/aoko_0-451.png" id="40_ydeqq"]
+[ext_resource type="Texture2D" uid="uid://ljynptd8o0p4" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-187.png" id="41_wgpcr"]
+[ext_resource type="Texture2D" uid="uid://bm6vpku4bg4gr" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-188.png" id="42_om35m"]
+[ext_resource type="Texture2D" uid="uid://bb1rm07gnp5l4" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-189.png" id="43_0omfb"]
+[ext_resource type="Texture2D" uid="uid://b82op5iujh13x" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-190.png" id="44_0hijq"]
+[ext_resource type="Texture2D" uid="uid://umvddumswrwt" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-191.png" id="45_hmh4c"]
+[ext_resource type="Texture2D" uid="uid://be1sfwlqvkgyp" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-192.png" id="46_l4l1g"]
+[ext_resource type="Texture2D" uid="uid://bbe1tvclhl5yo" path="res://assets/character sprites/aoko/aoko_jump/aoko_0-193.png" id="47_7xtls"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pdi0c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_xdo46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_untgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_eekjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_pf4xs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_r1cbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_u8hpd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1w4s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_03to4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hmc1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_wgpcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_om35m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0omfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0hijq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hmh4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_l4l1g")
+}],
+"loop": true,
+"name": &"aoko_crouch",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_tm1u8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wfgfv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lu0ha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_iib2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_u6j4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_r6yrg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8tdpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3240h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_v8u8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_pjikt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_50qdc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_cfyyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_excve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_2wyku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_p4b06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_px47t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_a553y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_owxbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_i777x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_drais")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_j8ncl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_gpuvu")
+}],
+"loop": true,
+"name": &"aoko_idle",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_hmc1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_wgpcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_om35m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_0omfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_0hijq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_hmh4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_l4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_7xtls")
+}],
+"loop": false,
+"name": &"aoko_jump",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_3240h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_v8u8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_pjikt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_50qdc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_cfyyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_excve")
+}],
+"loop": false,
+"name": &"aoko_light_1",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_owxbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_i777x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_drais")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_j8ncl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_gpuvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_pdi0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_kfopl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_k7bsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_vxdx5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_ydeqq")
+}],
+"loop": true,
+"name": &"aoko_walk",
+"speed": 24.0
+}]
+
+[node name="Yumi" instance=ExtResource("1_ptk46")]
+script = ExtResource("2_wfgfv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="0"]
+texture_filter = 1
+position = Vector2(0, -287)
+sprite_frames = SubResource("SpriteFrames_pdi0c")
+animation = &"aoko_idle"
+autoplay = "aoko_idle"

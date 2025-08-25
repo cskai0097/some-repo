@@ -1,0 +1,60 @@
+[gd_scene load_steps=9 format=3 uid="uid://bhc8hdcogrkuk"]
+
+[ext_resource type="Texture2D" uid="uid://ca1o2eq0khorf" path="res://icon.svg" id="1_hru4p"]
+[ext_resource type="Script" uid="uid://beaij6ue62g18" path="res://Scenes/BattleScene/battle_scene.gd" id="1_k434l"]
+[ext_resource type="PackedScene" uid="uid://dr5ucrliuffp" path="res://Scenes/Characters/Aelita/aelita.tscn" id="3_k434l"]
+[ext_resource type="PackedScene" uid="uid://bgmxiwjjwper8" path="res://Scenes/Characters/Yumi/Yumi.tscn" id="4_a4lly"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_l25k8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l25k8"]
+size = Vector2(1568.5, 65)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k434l"]
+size = Vector2(73, 723)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a4lly"]
+size = Vector2(74, 735)
+
+[node name="BattleScene" type="Node2D"]
+script = ExtResource("1_k434l")
+
+[node name="Background_1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+position = Vector2(576, 241.75)
+scale = Vector2(14.8554, 9.48682)
+texture = ExtResource("1_hru4p")
+region_enabled = true
+region_rect = Rect2(6.23737, 6.82646, 115.455, 112.727)
+
+[node name="Collisions" type="StaticBody2D" parent="."]
+collision_mask = 2
+physics_material_override = SubResource("PhysicsMaterial_l25k8")
+
+[node name="Floor" type="CollisionShape2D" parent="Collisions"]
+position = Vector2(642.75, 691)
+shape = SubResource("RectangleShape2D_l25k8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collisions"]
+position = Vector2(-103.5, 360.5)
+shape = SubResource("RectangleShape2D_k434l")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Collisions"]
+position = Vector2(1394, 356)
+shape = SubResource("RectangleShape2D_a4lly")
+
+[node name="Player 1" type="Node2D" parent="."]
+position = Vector2(158, 648)
+
+[node name="Aelita" parent="Player 1" instance=ExtResource("3_k434l")]
+
+[node name="Player2" type="Node2D" parent="."]
+position = Vector2(1100, 648)
+
+[node name="Yumi" parent="Player2" instance=ExtResource("4_a4lly")]
+collision_layer = 3
+
+[node name="FPSLabel" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0

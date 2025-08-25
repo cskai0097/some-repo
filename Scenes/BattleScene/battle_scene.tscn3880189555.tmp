@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://bhc8hdcogrkuk"]
+
+[ext_resource type="Texture2D" uid="uid://ca1o2eq0khorf" path="res://icon.svg" id="1_hru4p"]
+[ext_resource type="PackedScene" uid="uid://cmtq11jn4ek7g" path="res://Scenes/BaseFighter/BaseFighter.tscn" id="2_l25k8"]
+[ext_resource type="PackedScene" uid="uid://dr5ucrliuffp" path="res://Scenes/Characters/Aelita/aelita.tscn" id="3_k434l"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_l25k8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l25k8"]
+size = Vector2(1162, 65)
+
+[node name="BattleScene" type="Node2D"]
+
+[node name="Background_1" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+position = Vector2(576, 241.75)
+scale = Vector2(1.09542, 1.00682)
+texture = ExtResource("1_hru4p")
+region_enabled = true
+region_rect = Rect2(-460.506, -370.172, 1048.76, 807.832)
+
+[node name="Background_2" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+texture_repeat = 2
+position = Vector2(566, 264)
+scale = Vector2(1.09542, 1.00682)
+texture = ExtResource("1_hru4p")
+region_enabled = true
+region_rect = Rect2(-460.506, -370.172, 1048.76, 807.832)
+
+[node name="BaseFighter" parent="." instance=ExtResource("2_l25k8")]
+position = Vector2(967, 506)
+
+[node name="Collisions" type="RigidBody2D" parent="."]
+physics_material_override = SubResource("PhysicsMaterial_l25k8")
+gravity_scale = 0.0
+
+[node name="Floor" type="CollisionShape2D" parent="Collisions"]
+position = Vector2(571, 616.5)
+shape = SubResource("RectangleShape2D_l25k8")
+
+[node name="Left_Wall" type="CollisionShape2D" parent="Collisions"]
+position = Vector2(26, 338)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_l25k8")
+
+[node name="Right_Wall" type="CollisionShape2D" parent="Collisions"]
+position = Vector2(1120, 123)
+rotation = 1.57077
+shape = SubResource("RectangleShape2D_l25k8")
+
+[node name="Aelita" parent="." instance=ExtResource("3_k434l")]
+position = Vector2(181, 296)

@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://bu3bvywbtyqih"]
+
+[ext_resource type="Script" uid="uid://2iopnum1k2qg" path="res://Scenes/BaseFighter2/BaseFighter2.gd" id="1_kgy60"]
+[ext_resource type="Texture2D" uid="uid://ca1o2eq0khorf" path="res://icon.svg" id="2_6n8ap"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kgy60"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjcye"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ykwm5"]
+
+[node name="BaseCharacter2" type="CharacterBody2D"]
+script = ExtResource("1_kgy60")
+
+[node name="BaseCharacter2CB2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_kgy60")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("2_6n8ap")
+
+[node name="Hitbox" type="Area2D" parent="."]
+scale = Vector2(3.88094, 3.43508)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("RectangleShape2D_bjcye")
+debug_color = Color(0.987808, 0, 0.308995, 0.42)
+
+[node name="PushboxArea" type="Area2D" parent="."]
+
+[node name="Pushbox" type="CollisionShape2D" parent="PushboxArea"]
+shape = SubResource("RectangleShape2D_ykwm5")
+
+[node name="Pushbox_Crouch_Area" type="Area2D" parent="."]
+
+[node name="Pushbox_Crouch" type="CollisionShape2D" parent="Pushbox_Crouch_Area"]
+shape = SubResource("RectangleShape2D_ykwm5")
+debug_color = Color(0.375502, 0.567019, 1, 0.792157)
